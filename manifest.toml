@@ -7,7 +7,7 @@ name = "mygpo (gPodder.net)"
 description.en = "Manage podcast subscriptions, and sync them between apps and devices"
 description.fr = "Gérez vos sousciptions balado, et sychronisez-lez entre vos applis et appareils"
 
-version = "2026.10.13~ynh1"
+version = "2026.12.26~ynh1"
 
 maintainers = ["Jules Bertholet"]
 
@@ -46,8 +46,8 @@ ram.runtime = "100M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/gpodder/mygpo/archive/18193f0b77e02cbf502baaa632d6188dcc9ff04c.tar.gz"
-    sha256 = "e8a8655b6ef5cabe247d3688ef873e57c678e6f7da5cb3829e3d7085c5c4a4ab"
+    url = "https://github.com/gpodder/mygpo/archive/cc008e7fd5e05037592f2eb9ce78362d4b4176d8.tar.gz"
+    sha256 = "f8852d31f8453c2b7b1a04d2f2b5f03dc258fbe78571216a7256d1e5aec00d3e"
 
     autoupdate.strategy = "latest_github_commit"
 
